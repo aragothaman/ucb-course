@@ -13,12 +13,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "study-notes/Precision -Recall.md",
+                "file": "study-notes/Additional Resources.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Precision -Recall"
+              "title": "Additional Resources"
             }
           }
         ]
@@ -190,16 +193,36 @@
   },
   "active": "9f8215564ba8eb0e",
   "lastOpenFiles": [
-    "module_12/colab_activity12_2_starter.zip",
-    "module_12/colab_activity12_3_starter.zip",
-    "module_12/M10-QRG.pdf",
-    "Pasted image 20261004233358.png",
+    "m22/try_it_22_1_starter.zip",
+    "m22/try_it_22_2_starter.zip",
+    "m22/M22-Transcripts.pdf",
+    "m22/M22-QRG.pdf",
+    "m22/Assignment22_1_solution.zip",
+    "m22/Assignment22_2_solution.zip",
+    "m22/Assignment22_3_solution.zip",
+    "m22/Assignment22_4_solution.zip",
+    "m22/Assignment22_5_solution.zip",
+    "m22/try_it_22_1_solution.zip",
+    "m22/try_it_22_2_solution.zip",
+    "README.md",
+    "m21/Notes.md",
+    "study-notes/Additional Resources.md",
+    "m17/module17_starter/README.md",
     "study-notes/capstone/Project Ideas.md",
-    "study-notes/Precision -Recall.md",
-    "study-notes/capstone/datasets_context.md",
-    "study-notes/capstone/wellbeing-ml-paper-datasets.md",
     "study-notes/capstone/Untitled.md",
     "study-notes/capstone/Instructions.md",
-    "study-notes/zimages/Pasted image 20260710222155.png"
+    "study-notes/capstone/datasets_context.md",
+    "study-notes/Precision -Recall.md",
+    "m_13/colab_activity13_4_starter/images/dboundary.png",
+    "m_13/colab_activity13_4_starter/images/lr.png",
+    "m_13/colab_activity13_4_starter/images/thresh.png",
+    "m_13/colab_activity13_4_starter/images/sigmoid.png",
+    "m_13/colab_activity13_4_starter/images/flipperdist.png",
+    "m_13/colab_activity13_3_starter/images/coefl1.png",
+    "m_13/images/thresh.png",
+    "m_13/images/sigmoid.png",
+    "m_13/images/lr.png",
+    "m_13/images/flipperdist.png",
+    "study-notes/capstone/wellbeing-ml-paper-datasets.md"
   ]
 }
