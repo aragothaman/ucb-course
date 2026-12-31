@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "study-notes/Additional Resources.md",
+                "file": "study-notes/capstone/Project Ideas.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,10 +21,28 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Additional Resources"
+              "title": "Project Ideas"
+            }
+          },
+          {
+            "id": "3a7306a4dae0f03c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "final-project/Capstone 11.1 - Problem Statement.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Capstone 11.1 - Problem Statement"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -191,24 +209,31 @@
       "bases:Create new base": false
     }
   },
-  "active": "9f8215564ba8eb0e",
+  "active": "3a7306a4dae0f03c",
   "lastOpenFiles": [
-    "m22/try_it_22_1_starter.zip",
-    "m22/try_it_22_2_starter.zip",
-    "m22/M22-Transcripts.pdf",
-    "m22/M22-QRG.pdf",
-    "m22/Assignment22_1_solution.zip",
-    "m22/Assignment22_2_solution.zip",
-    "m22/Assignment22_3_solution.zip",
-    "m22/Assignment22_4_solution.zip",
-    "m22/Assignment22_5_solution.zip",
-    "m22/try_it_22_1_solution.zip",
-    "m22/try_it_22_2_solution.zip",
+    "final-project/churn_business_recommendations_v2.ipynb",
+    "final-project/churn_business_recommendations.ipynb",
+    "final-project/old-readme.ipynb",
+    "final-project/README.ipynb",
+    "final-project/churn_rf_permutation_importance.ipynb",
+    "final-project/old-readme.md",
+    "final-project/churn_smote_experiment.ipynb",
+    "final-project/churn_neural_networks.ipynb",
+    "final-project/churn_modeling.ipynb",
+    "final-project/README.md",
+    "final-project/data/Telco_customer_churn.xlsx",
+    "final-project/data",
+    "final-project/churn_eda.ipynb",
+    "study-notes/capstone/Project Ideas.md",
+    "final-project/Capstone 11.1 - Problem Statement.md",
+    "study-notes/Additional Resources.md",
+    "car-prices-practical-ii/practical_application_II_starter/README.md",
+    "car-prices-practical-ii/practical_application_II_starter/images/kurt.jpeg",
+    "car-prices-practical-ii/practical_application_II_starter/images/crisp.png",
+    "car-prices-practical-ii/README.md",
     "README.md",
     "m21/Notes.md",
-    "study-notes/Additional Resources.md",
     "m17/module17_starter/README.md",
-    "study-notes/capstone/Project Ideas.md",
     "study-notes/capstone/Untitled.md",
     "study-notes/capstone/Instructions.md",
     "study-notes/capstone/datasets_context.md",
@@ -221,8 +246,6 @@
     "m_13/colab_activity13_3_starter/images/coefl1.png",
     "m_13/images/thresh.png",
     "m_13/images/sigmoid.png",
-    "m_13/images/lr.png",
-    "m_13/images/flipperdist.png",
     "study-notes/capstone/wellbeing-ml-paper-datasets.md"
   ]
 }
